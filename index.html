@@ -3,5 +3,30 @@
 @media(max-width:950px){aside{display:none}body.open aside{display:block}body.open #shade{display:block;position:fixed;inset:0;background:#251d4255;z-index:3}.menu{display:flex}main{margin:0}}
 @media(max-width:660px){.grid{grid-template-columns:1fr;gap:10px}.card{padding:15px}.card b{margin-top:8px}.hero{height:205px}.hero canvas{width:130%;left:-19%}.hero:after{background:linear-gradient(90deg,#f9e6ff,#ffeafaad 44%,transparent 74%)}.hero h1{font-size:clamp(27px,7.4vw,38px)}.hero .tag{font-size:9px;letter-spacing:.7px}header span,header>svg,header button span{display:none}header{height:55px;gap:4px}article{margin-top:22px;width:91%}h1{font-size:35px}.rule .row{flex-wrap:wrap}.rule .row a{font-size:13px}.rule img{width:37px}}
 @media print{aside,header,.bottom,button{display:none}main{margin:0}}
-</style><aside><a href="#welcome"><img class=logo src="Frame 12.webp" alt="Girls Leading Tech"></a><button class=search onclick="searchGuide()"></button><nav></nav></aside><div id=shade onclick="document.body.classList.remove('open')"></div><main><header></header><article></article></main><dialog><div class=row><input placeholder="Search all topics" aria-label="Search all topics"><button onclick="this.closest('dialog').close()">Esc</button></div><section></section></dialog>
-<script src=guide.js></script><script src=art.js></script><script src=app.js></script></html>
+</style>
+<link rel="stylesheet" href="handbook.css">
+<meta name="description" content="Girls Leading Tech’s six-month campus lead handbook. Plan a first activity, find a peer, lead a workshop and share what you learned.">
+<body>
+<a class="skip" href="#content">Skip to guide</a>
+<aside id="sidebar" aria-label="Guide menu">
+  <div class="top">
+    <a href="#welcome"><img class="logo" src="Frame 12.webp" alt="Girls Leading Tech"></a>
+    <button class="closeNav menu" aria-label="Close navigation">✕</button>
+    <button class="search" aria-label="Search guide"></button>
+  </div>
+  <nav aria-label="Topics"></nav>
+</aside>
+<div id="shade"></div>
+<main>
+  <header></header>
+  <article id="content" tabindex="-1"></article>
+</main>
+<dialog aria-label="Search the guide">
+  <div class="row"><input type="search" placeholder="Try “speaker”, “exams”, “Hindi”…" aria-label="Search all topics"><button class="dismiss" aria-label="Close search">Esc</button></div>
+  <div class="count" role="status"></div>
+  <section></section>
+</dialog>
+<script src="guide.js"></script>
+<script src="art.js"></script>
+<script src="app.js"></script>
+</body></html>
